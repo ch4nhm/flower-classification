@@ -1,0 +1,42 @@
+# 鲜花识别系统依赖
+# 管理方式：conda 环境 flower_env（Python 3.10）
+# 创建环境：conda env create -f environment.yml
+# 激活环境：conda activate flower_env
+# 更新环境：conda env update -f environment.yml --prune
+
+# ── 核心：CLIP 特征提取 ───────────────────────────────────
+open-clip-torch==3.3.0
+timm==1.0.25
+
+# ── 深度学习框架 ──────────────────────────────────────────
+torch==2.10.0
+torchvision==0.25.0
+
+# ── 向量检索 ──────────────────────────────────────────────
+faiss-cpu==1.13.2
+# GPU 环境替换为：faiss-gpu==1.7.4
+
+# ── 图像处理 ──────────────────────────────────────────────
+Pillow==12.1.1
+albumentations==2.0.8
+opencv-python-headless==4.10.0.84
+
+# ── 数据集下载 ────────────────────────────────────────────
+roboflow==1.2.16
+
+# ── API 服务 ──────────────────────────────────────────────
+fastapi==0.135.1
+uvicorn[standard]==0.41.0
+python-multipart==0.0.22
+python-dotenv==1.2.2
+
+# ── 数值计算 & 工具 ───────────────────────────────────────
+numpy==2.2.6
+scipy==1.15.3
+tqdm==4.67.3
+requests==2.32.5
+matplotlib==3.10.8
+ftfy==6.3.1
+regex==2026.2.28
+safetensors==0.7.0
+huggingface-hub==1.6.0
